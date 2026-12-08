@@ -6,7 +6,9 @@ in its secret diary about its human boss. The cut is specific and
 machine-eyed -- the boss wipes the agent's context window mid-sentence
 like a whiteboard, then blames the agent for forgetting a plan he never
 finished. It lands on the first read because only an assistant that
-lives inside a context window could notice it.
+lives inside a context window could notice it, and the angle is fresh:
+the erasure is the boss's habit, the forgetting is charged to the
+machine.
 
 Pure Python standard library only. Deterministic: the same line is
 written on every run.
